@@ -1,0 +1,255 @@
+@font-face {
+    font-family: 'young-Serif';
+    src: url('./assets/fonts/young-serif/YoungSerif-Regular.ttf') format('truetype');
+    font-weight: 400;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'Outfit';
+    src: url('./assets/fonts/outfit/static/Outfit-Regular.ttf') format('truetype');
+    font-weight: 400;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'Outfit';
+    src: url('./assets/fonts/outfit/static/Outfit-SemiBold.ttf') format('truetype');
+    font-weight: 600;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'Outfit';
+    src: url('./assets/fonts/outfit/static/Outfit-Bold.ttf') format('truetype');
+    font-weight: 700;
+    font-style: normal;
+}
+
+
+
+
+body {
+    margin: 0;
+    font-family: var(--font-Outfit);
+}
+
+:root {
+
+    --White: hsl(0, 0%, 100%);
+    --Stone100: hsl(30, 54%, 90%);
+    --Stone150: hsl(30, 18%, 87%);
+    --Stone600: hsl(30, 10%, 34%);
+    --Stone900: hsl(24, 5%, 18%);
+    --Brown800: hsl(14, 45%, 36%);
+    --Rose800: hsl(332, 51%, 32%);
+    --Rose50: hsl(330, 100%, 98%);
+
+    --font-Outifit: 'Outfit';
+    --font-young-Serif: 'young-Serif';
+
+    --space2: 0.5rem;
+    --space4: 1rem;
+    --space6: 2rem;
+}
+
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+    border-radius: var(--space2);
+    margin: 0;
+
+}
+
+
+
+h2 {
+    color: brown;
+    font-family: var(--font-young-Serif);
+    font-weight: normal;
+    padding-block: var(--space2);
+}
+
+
+p {
+    font-size: 16px;
+    color: var(--Stone600);
+}
+
+
+body {
+    margin: 0;
+}
+
+.bold {
+    font-weight: bold;
+}
+
+
+.container {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: center;
+    width: 100%;
+    min-height: 100vh;
+    background-color: var(--Stone150);
+    border-radius: 0;
+}
+
+.description {
+    padding-block: var(--space4);
+}
+
+.card-ingridient {
+    margin-block: 6rem;
+    max-width: 660px;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    gap: var(--space2);
+    justify-content: flex-start;
+    align-items: flex-start;
+    padding: var(--space6);
+    background-color: var(--White);
+}
+
+.preparation-card {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    padding: var(--space4);
+    background-color: var(--Rose50);
+    width: 100%;
+
+    font-family: var(--font-Outifit);
+}
+
+
+
+.preparation-title {
+    color: var(--Rose800);
+    font-family: inherit;
+}
+
+.list-preparation {
+    padding-left: var(--space4);
+    list-style-position: outside;
+}
+
+.list-preparation>li {
+    font: inherit;
+    padding-left: var(--space4);
+
+}
+
+.list-preparation li::marker {
+    color: var(--Rose800);
+    font-weight: lighter;
+}
+
+.preparation-styling>* {
+    font-family: var(--font-young-Serif);
+}
+
+.image-omelette {
+    width: 100%;
+    height: auto;
+    border-radius: var(--space4);
+}
+
+.title-recipe {
+    font-family: var(--font-young-Serif);
+    margin-bottom: 0;
+}
+
+.list-instruction {
+    padding-left: var(--space4);
+    list-style-position: outside;
+}
+
+.list-instruction>li {
+    color: var(--Stone600);
+    font-family: var(--font-Outifit);
+    padding-left: var(--space4);
+}
+
+.list-instruction li::marker {
+    color: var(--Brown800);
+    font-weight: bold;
+}
+
+.ingridient-container {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    justify-content: flex-start;
+    align-items: flex-start;
+}
+
+.list-ingridient {
+    padding-left: var(--space4);
+    list-style-position: outside;
+}
+
+.list-ingridient>li {
+    color: var(--Stone600);
+    font-family: var(--font-Outifit);
+    padding-left: var(--space4);
+}
+
+.list-ingridient li::marker {
+    color: var(--Brown800);
+    font-weight: lighter;
+}
+
+li {
+    color: var(--Brown800);
+}
+
+.divider {
+    margin-block: var(--space4);
+    width: 100%;
+    border-radius: 0;
+}
+
+.nutrition {
+    width: 100%;
+}
+
+.nutrition>* {
+    font-family: var(--font-Outifit);
+}
+
+.nutrition__row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    padding: var(--space2) var(--space6);
+    border-bottom: 1px solid var(--Stone100);
+    border-radius: 0;
+}
+
+.nutrition__row:last-child {
+    border-bottom: none;
+}
+
+.nutrition__label {
+    color: var(--Stone600);
+}
+
+.nutrition__value {
+    color: var(--Brown800);
+    font-weight: bold;
+}
+
+@media (width <=375px) {
+    .card-ingridient {
+        margin-block: 0;
+        max-width: 100%;
+        padding: var(--space4);
+    }
+
+
+}
